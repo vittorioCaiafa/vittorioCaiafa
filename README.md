@@ -24,11 +24,11 @@ Full-Stack Engineer building fintech software at Centinel, where we automate acc
 ### 💼 Current Jobs
 
 <!-- JOBS:START -->
-| Company | Role | Since | Time |
-|---|---|---|---|
-| <img src="assets/logos/centinel.jpg" width="16" height="16" align="center" alt=""> [Centinel](https://centinel.finance/) | Full-Stack Software Engineer | Oct 2026 | 3 mos |
-| <img src="assets/logos/optitask.png" width="16" height="16" align="center" alt=""> [OptiTask](https://landing.opti-task.com/) | Full-Stack Software Developer | Sep 2025 | 1 yr 4 mos |
-| <img src="assets/logos/snp.png" width="16" height="16" align="center" alt=""> [SNP Group](https://www.snpgroup.com/) | SAP Cutover Specialist | Apr 2024 | 2 yrs 9 mos |
+| Company | Role | Since | Until | Time |
+|---|---|---|---|---|
+| <img src="assets/logos/centinel.jpg" width="16" height="16" align="center" alt=""> [Centinel](https://centinel.finance/) | Full-Stack Software Engineer | Oct 2026 | **Present** | 3 mos |
+| <img src="assets/logos/optitask.png" width="16" height="16" align="center" alt=""> [OptiTask](https://landing.opti-task.com/) | Full-Stack Software Developer | Sep 2025 | **Present** | 1 yr 4 mos |
+| <img src="assets/logos/snp.png" width="16" height="16" align="center" alt=""> [SNP Group](https://www.snpgroup.com/) | SAP Cutover Specialist | Apr 2024 | **Present** | 2 yrs 9 mos |
 <!-- JOBS:END -->
 
 ### 🎓 Highlight
