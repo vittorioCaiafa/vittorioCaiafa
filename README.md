@@ -1,9 +1,9 @@
 <div align="center">
 
 # Vittorio Caiafa
-### Software Engineer · Full-Stack · Systems Integration
+### Full-Stack Engineer · Fintech · TypeScript · React · AI-assisted development
 
-Graduated from Universidad ORT Uruguay
+Software Engineer, Universidad ORT Uruguay · EN / ES / PT
 
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:vittorio.caiafa@gmail.com)&nbsp;
 [![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/vittorio-caiafa/)&nbsp;
@@ -16,16 +16,19 @@ Graduated from Universidad ORT Uruguay
 
 ## 🚀 About Me
 
-Full-stack Software Engineer with a Systems Engineering degree from Universidad ORT Uruguay. Experienced in agile environments, building scalable web applications and system integrations. I focus on clean architecture, maintainable code, and delivering real business value.
+Full-Stack Engineer building fintech software at Centinel, where we automate accounts payable for finance teams. I ship features end-to-end, from API to React + TypeScript UI, working AI-first with Claude Code inside a TDD and CI workflow.
 
-- 🔭 Actively working on personal and open-source projects
-- 🌱 Always sharpening skills in cloud infrastructure and modern frontend frameworks
-- 🔎 Open to full-time or remote software engineering roles
+- 🤖 AI-first: agents write with me, tests and CI keep it honest
+- 🔎 Open to remote software engineering roles
 - 📄 [Download my CV](https://github.com/user-attachments/files/28351370/CV_Vittorio_Caiafa_EN.pdf)
 
 ### 💼 Current Jobs
-- [SNP Group](https://www.snpgroup.com/) - Trainee Cutover
-- [OptiTask](https://landing.opti-task.com/) - Fullstack Software Developer
+- [Centinel](https://centinel.finance/) - Full-Stack Software Engineer
+- [OptiTask](https://landing.opti-task.com/) - Full-Stack Software Developer
+- [SNP Group](https://www.snpgroup.com/) - SAP Cutover Specialist
+
+### 🎓 Highlight
+- **HomeDesign** (thesis, 93/100): AR furniture app with AI-generated 3D models (Meshy AI)
 
 ---
 
@@ -33,8 +36,10 @@ Full-stack Software Engineer with a Systems Engineering degree from Universidad 
 
 **Languages & Frameworks**
 
-[![Languages](https://skillicons.dev/icons?i=ts,js,py,react,vue,nodejs,html,css,angular,dotnet)]()
+[![Languages](https://skillicons.dev/icons?i=ts,js,react,vue,nodejs,py,html,css,angular,dotnet)]()
 
 **Tools & Platforms**
 
-[![Tools](https://skillicons.dev/icons?i=vscode,git,github,docker,aws,postgres,azure,postman,visualstudio,selenium,figma,notion)]()
+[![Tools](https://skillicons.dev/icons?i=vscode,git,github,docker,aws,postgres,azure,postman,figma,notion)]()
+
+**AI:** Claude Code
