@@ -23,9 +23,14 @@ Full-Stack Engineer building fintech software at Centinel, where we automate acc
 - 📄 [Download my CV](https://github.com/user-attachments/files/28351370/CV_Vittorio_Caiafa_EN.pdf)
 
 ### 💼 Current Jobs
-- [Centinel](https://centinel.finance/) - Full-Stack Software Engineer
-- [OptiTask](https://landing.opti-task.com/) - Full-Stack Software Developer
-- [SNP Group](https://www.snpgroup.com/) - SAP Cutover Specialist
+
+<!-- JOBS:START -->
+| Company | Role | Since | Time |
+|---|---|---|---|
+| [Centinel](https://centinel.finance/) | Full-Stack Software Engineer | Oct 2026 | 3 mos |
+| [OptiTask](https://landing.opti-task.com/) | Full-Stack Software Developer | Sep 2025 | 1 yr 4 mos |
+| [SNP Group](https://www.snpgroup.com/) | SAP Cutover Specialist | Apr 2024 | 2 yrs 9 mos |
+<!-- JOBS:END -->
 
 ### 🎓 Highlight
 - **HomeDesign** (thesis, 93/100): AR furniture app with AI-generated 3D models (Meshy AI)
