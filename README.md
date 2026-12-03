@@ -7,8 +7,7 @@ Software Engineer, Universidad ORT Uruguay · EN / ES / PT
 
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:vittorio.caiafa@gmail.com)&nbsp;
 [![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/vittorio-caiafa/)&nbsp;
-
-[Personal Portfolio](https://vittoriocaiafa.github.io/)
+[![Portfolio](assets/icons/portfolio.svg)](https://vittoriocaiafa.github.io/)&nbsp;
 
 </div> 
 

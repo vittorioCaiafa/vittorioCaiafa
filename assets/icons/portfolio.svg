@@ -1,0 +1,10 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="60" fill="#29B6F6"/>
+  <g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none">
+    <circle cx="128" cy="128" r="76"/>
+    <ellipse cx="128" cy="128" rx="34" ry="76"/>
+    <line x1="52" y1="128" x2="204" y2="128"/>
+    <path d="M64 90 H192"/>
+    <path d="M64 166 H192"/>
+  </g>
+</svg>
