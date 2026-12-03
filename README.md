@@ -19,7 +19,7 @@ Full-Stack Engineer building fintech software at Centinel, where we automate acc
 
 - 🤖 AI-first: agents write with me, tests and CI keep it honest
 - 🔎 Open to remote software engineering roles
-- 📄 [Download my CV](https://github.com/user-attachments/files/28351370/CV_Vittorio_Caiafa_EN.pdf)
+- 📄 [Download my CV](https://github.com/vittorioCaiafa/vittorioCaiafa/raw/main/CV_Vittorio_Caiafa_EN.pdf)
 
 ### 💼 Current Jobs
 
